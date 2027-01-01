@@ -83,6 +83,14 @@ The maintainer's comment and local upstream commits, not that flag alone, establ
 
 The profile says **landed**, without implying that every submission to FFmpeg, VLC, Linux or NVIDIA has also been accepted.
 
+### Contributor ranking
+
+- **Claim in the README:** ranked 52nd in Brazil in 2026 on Gitista.
+- **Source:** Gitista's own data file for Brazil (`https://gitista.com/data/br.json`, field `generatedAt` 2026-12-13), read on 2027-01-01: login `danielcamposramos` has `countryRank` 52 among 6,084 listed developers and `worldRank` 1748.
+- **What the site ranks** (its "How It Works" page, read the same day): GitHub users whose profile location names the country, with at least 50 followers, ordered by total public contributions (pull requests, reviews, issues and repositories) taken from GitHub's public API.
+- **The period:** the site does not state it. GitHub's API counts one year back when no dates are given (its own description of `contributionsCollection`: "If omitted, defaults to a year ago"), and the site's figures for this account (1,311 pull requests, 104 issues, 53 repositories) sit just under GitHub's own counts for the year ending 2026-12-13 (1,341, 109, 54, read 2027-01-01) and well under an all-time count. So the place reflects about twelve months of public contributions up to December 2026; the README says "in 2026" and names the snapshot date.
+- **Boundaries:** this is one third-party leaderboard's snapshot, not a count of all Brazilian contributors; the place moves with each refresh of the site's data, so the README names the site and the snapshot date and says nothing wider. Check the live page before changing the number.
+
 ## Repositories and hardware evidence
 
 ### Engineering methods spotlight
