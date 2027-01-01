@@ -12,6 +12,9 @@ I connect hardware, software and people: from Linux systems and display signalli
 Based in Brasília, Brazil.
 Building with a global community.
 
+Ranked **52nd in Brazil in 2026** on [Gitista](https://gitista.com/search/?country=BR&handle=danielcamposramos), a leaderboard of open-source contributors built from GitHub's public data (snapshot of 13 December 2026).
+That place is team work: mine and my AI partners'.
+
 [EchoSystems](https://echosystems.ai/) · [LinkedIn](https://www.linkedin.com/in/danielcamposramos/) · [Lattes CV](http://lattes.cnpq.br/5804732092654795) · [Get in touch](mailto:contact@echosystems.ai)
 
 **Programming & markup**
